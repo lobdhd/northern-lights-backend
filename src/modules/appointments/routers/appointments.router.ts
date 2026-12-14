@@ -1,0 +1,20 @@
+import { Router } from "express";
+import { requireAccess } from "../../_shared/final-module-access.js";
+import * as controller from "../controllers/appointments.controller.js";
+
+const appointmentsRouter = Router();
+appointmentsRouter.get("/slots/available", requireAccess(), controller.available);
+appointmentsRouter.get("/slots/mine", requireAccess("PSYCHOLOGIST"), controller.mySchedule);
+appointmentsRouter.get("/slots/admin", requireAccess("ADMIN"), controller.adminSchedule);
+appointmentsRouter.post("/slots", requireAccess("PSYCHOLOGIST", "ADMIN"), controller.createSlot);
+appointmentsRouter.patch("/slots/:id/status", requireAccess("PSYCHOLOGIST", "ADMIN"), controller.changeSlotStatus);
+appointmentsRouter.post("/", requireAccess(), controller.book);
+appointmentsRouter.get("/mine", requireAccess(), controller.mine);
+appointmentsRouter.get("/managed", requireAccess("PSYCHOLOGIST"), controller.managed);
+appointmentsRouter.get("/admin", requireAccess("ADMIN"), controller.admin);
+appointmentsRouter.post("/:id/confirm", requireAccess("PSYCHOLOGIST"), controller.confirm);
+appointmentsRouter.post("/:id/cancel", requireAccess(), controller.cancel);
+appointmentsRouter.post("/:id/complete", requireAccess("PSYCHOLOGIST"), controller.complete);
+appointmentsRouter.post("/:id/no-show", requireAccess("PSYCHOLOGIST"), controller.noShow);
+export { appointmentsRouter };
+export default appointmentsRouter;

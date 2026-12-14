@@ -1,0 +1,79 @@
+[
+  {
+    "code": "BULLYING",
+    "name": "Буллинг",
+    "description": "Травля и систематическое давление",
+    "defaultPriority": "HIGH",
+    "sortOrder": 10
+  },
+  {
+    "code": "CYBERBULLYING",
+    "name": "Кибербуллинг",
+    "description": "Травля и преследование в интернете",
+    "defaultPriority": "HIGH",
+    "sortOrder": 20
+  },
+  {
+    "code": "FAMILY",
+    "name": "Семейные проблемы",
+    "description": "Трудности в семье",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 30
+  },
+  {
+    "code": "ANXIETY",
+    "name": "Тревожность",
+    "description": "Тревога и переживания",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 40
+  },
+  {
+    "code": "STRESS",
+    "name": "Стресс",
+    "description": "Эмоциональная и учебная нагрузка",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 50
+  },
+  {
+    "code": "EDUCATION",
+    "name": "Проблемы с учёбой",
+    "description": "Трудности в обучении",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 60
+  },
+  {
+    "code": "CONFLICT",
+    "name": "Конфликты",
+    "description": "Разногласия и сложные ситуации в общении",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 70
+  },
+  {
+    "code": "VIOLENCE",
+    "name": "Насилие",
+    "description": "Угрозы и физическое или психологическое насилие",
+    "defaultPriority": "HIGH",
+    "sortOrder": 80
+  },
+  {
+    "code": "SELF_ESTEEM",
+    "name": "Самооценка",
+    "description": "Неуверенность в себе",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 90
+  },
+  {
+    "code": "RELATIONSHIPS",
+    "name": "Отношения",
+    "description": "Сложности в межличностных отношениях",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 100
+  },
+  {
+    "code": "OTHER",
+    "name": "Другое",
+    "description": "Любые другие вопросы и обращения",
+    "defaultPriority": "NORMAL",
+    "sortOrder": 110
+  }
+]
